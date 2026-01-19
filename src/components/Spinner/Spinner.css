@@ -1,0 +1,72 @@
+.spinner {
+  display: inline-block;
+  position: relative;
+}
+
+.spinner__circle {
+  border-radius: 50%;
+  border-style: solid;
+  animation: spin 1s linear infinite;
+}
+
+.spinner--sm {
+  width: 20px;
+  height: 20px;
+}
+
+.spinner--sm .spinner__circle {
+  width: 20px;
+  height: 20px;
+  border-width: 2px;
+}
+
+.spinner--md {
+  width: 40px;
+  height: 40px;
+}
+
+.spinner--md .spinner__circle {
+  width: 40px;
+  height: 40px;
+  border-width: 3px;
+}
+
+.spinner--lg {
+  width: 60px;
+  height: 60px;
+}
+
+.spinner--lg .spinner__circle {
+  width: 60px;
+  height: 60px;
+  border-width: 4px;
+}
+
+.spinner--primary .spinner__circle {
+  border-color: #667eea;
+  border-top-color: transparent;
+}
+
+.spinner--secondary .spinner__circle {
+  border-color: #6c757d;
+  border-top-color: transparent;
+}
+
+.spinner--success .spinner__circle {
+  border-color: #38ef7d;
+  border-top-color: transparent;
+}
+
+.spinner--danger .spinner__circle {
+  border-color: #fa709a;
+  border-top-color: transparent;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
